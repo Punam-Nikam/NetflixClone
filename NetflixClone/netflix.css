@@ -1,0 +1,254 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.main {
+    background-image: url(netflixBG.png);
+    height: 80vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    position: relative;
+
+}
+
+body {
+    background-color: black;
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 64vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+
+}
+
+nav img {
+    color: red;
+    width: 145px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    /* height: 90%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    font-family: sans-serif;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-weight: bolder;
+    font-size: 48px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(45, 45, 42);
+}
+
+.btn {
+    padding: 3px 8px;
+    background-color: rgba(248, 243, 243, 0.021);
+    font-weight: 400;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    margin: 12px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.btn-red-in {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    font-size: 15px;
+    font-weight: 900;
+    border-radius: 4px;
+    background-color: rgb(23, 23, 23, 0.2);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+    color: white;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    font-family: sans-serif;
+}
+@media screen and (max-width: 1300px) {
+    .first{
+        flex-wrap: wrap;
+    }
+}
+.first>:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 45px;
+    font-weight: bolder;
+}
+
+.first :nth-child(2) {
+    font-size: 24px;
+}
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+    
+}
+
+.secImg video {
+    position: absolute;
+    top: 51px;
+    right: 0;
+    width: 28vw;
+}
+
+.first .second {
+    font-size: 45px;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.first .fourth {
+    font-size: 45px;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: column;   
+  margin-left:50px; /* Adjust gap size */
+}
+.secImg2 img {
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+    padding: 25px;
+    border-radius: 40px;
+    
+}
+.faqbox:hover{
+    background-color: rgb(127, 123, 123);
+}
+.faq{
+    color: white;
+    background-color: black;
+    padding: 34px;
+    font-family: sans-serif;
+}
+.faq h2{
+    text-align: center;
+    padding: 34px;
+    font-size: 48px;
+    font-family: sans-serif;
+}
+
+.faqbox{
+    display: flex;
+    justify-content: space-between;
+    padding: 24px;
+    background-color:rgb(60, 58, 58);
+    max-width: 60vw;
+    margin: 34px auto;
+    cursor: pointer;
+    font-size: 24px;
+}
+footer{
+    color: white;
+     max-width: 60vw;
+    margin: auto;
+    padding: 34px;
+}
+
+.footer a{
+    text-decoration: underline;
+    color: white;
+    font-size: 14px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+@media screen and (max-width: 1300px) {
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+.questions{
+    padding: 34px 0;
+}
+.footer-items{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 23px;
+}
+
